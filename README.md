@@ -1,12 +1,12 @@
-# Jeffrey – Local Butler AI
+# JEFFEREY AI
 
 **Author:** Laszlo Czako  
 **Status:** Early MVP – Concept + reference implementation
 
-Jeffrey is a **local, on-device AI butler** designed to run on your own computer, with:
+Jeffrey is a **local, on-device personal AI** designed to run on your own computer, with:
 
 - Persistent, on-disk memory  
-- A defined British-butler personality (dry, sarcastic, loyal)  
+- A defined configurable personality (dry, sarcastic, loyal)  
 - The ability to later integrate with:
   - Local or cloud LLMs
   - File access
